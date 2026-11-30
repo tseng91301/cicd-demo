@@ -11,4 +11,3 @@ def test_divide():
     assert divide(10, 2) == 5.0
     with pytest.raises(ValueError):
         divide(10, 0)
-        
