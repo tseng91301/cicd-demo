@@ -7,6 +7,7 @@ def divide(a: float, b: float) -> float:
         raise ValueError("除數不能為零")
     return a / b
 
+
 def minus(a: int, b: int) -> int:
     return a - b
 
