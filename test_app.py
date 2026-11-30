@@ -12,6 +12,7 @@ def test_divide():
     with pytest.raises(ValueError):
         divide(10, 0)
 
+
 def test_minus():
     assert minus(10, 2) == 8
     assert minus(-1, 1) == -2
