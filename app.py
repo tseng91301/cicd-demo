@@ -8,5 +8,9 @@ def divide(a: float, b: float) -> float:
     return a / b
 
 
+def minus(a: int, b: int) -> int:
+    return a - b
+
+
 if __name__ == "__main__":
     print(f"2 + 3 = {add(2, 3)}")
